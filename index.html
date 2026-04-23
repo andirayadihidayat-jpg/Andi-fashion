@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andi Rayadi - Toko Fashion Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2>🧥 Andi Rayadi</h2>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#categories">Kategori</a></li>
+                    <li><a href="#cart" class="cart-btn">🛒 Keranjang (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Selamat Datang di Toko Online</h1>
+            <p>Temukan koleksi celana fashion premium terbaik dari Andi Rayadi</p>
+            <button class="cta-button" onclick="scrollToProducts()">Lihat Produk</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Featured Products -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2 class="section-title">Produk Unggulan</h2>
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Andi Rayadi</h3>
+                    <p>Toko Fashion Premium Terpercaya</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <p>📧 <a href="mailto:andirayadihidayat@gmail.com">andirayadihidayat@gmail.com</a></p>
+                    <p>📱 <a href="https://wa.me/6281222861298" target="_blank">081222861298</a></p>
+                </div>
+                <div class="footer-rights">
+                    <p>&copy; 2024 Andi Rayadi. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Keranjang Belanja</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: Rp <span id="cart-total">0</span></strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
